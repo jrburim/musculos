@@ -1,0 +1,1176 @@
+{
+  "musculos": [
+    {
+      "nome": "Reto Abdominal",
+      "localizacao": ["TRONCO E CORE", "ABDOMINAIS"],
+      "funcoes": [
+        "Flexão do tronco",
+        "Compressão abdominal",
+        "Retroversão pélvica (ajuda a achatar a lombar)"
+      ],
+      "obs": "Músculo do tanquinho, dividido por interseções tendíneas e linha alba.",
+      "exercicio_ativo": "Crunch, abdominal curto, prancha com foco em retroversão pélvica.",
+      "exercicio_passivo": "Alongamento em posição de cobra (extensão de tronco)."
+    },
+    {
+      "nome": "Oblíquo Externo",
+      "localizacao": ["TRONCO E CORE", "ABDOMINAIS"],
+      "funcoes": [
+        "Flexão do tronco (bilateral)",
+        "Rotação contralateral do tronco (unilateral)",
+        "Flexão lateral ipsilateral",
+        "Compressão abdominal"
+      ],
+      "obs": "Fibras em direção superolateral para ínferomedial (padrão mãos nos bolsos).",
+      "exercicio_ativo": "Prancha lateral, Russian twist.",
+      "exercicio_passivo": "Rotação de tronco sentado com ajuda para o lado oposto ao músculo alongado."
+    },
+    {
+      "nome": "Oblíquo Interno",
+      "localizacao": ["TRONCO E CORE", "ABDOMINAIS"],
+      "funcoes": [
+        "Flexão do tronco (bilateral)",
+        "Rotação ipsilateral do tronco (unilateral)",
+        "Flexão lateral ipsilateral",
+        "Compressão abdominal"
+      ],
+      "obs": "Fibras aproximadamente perpendiculares às do oblíquo externo.",
+      "exercicio_ativo": "Bicycle crunch, prancha com rotação de tronco.",
+      "exercicio_passivo": "Torção lombar/torácica em decúbito, com ajuda."
+    },
+    {
+      "nome": "Transverso do Abdômen",
+      "localizacao": ["TRONCO E CORE", "ABDOMINAIS"],
+      "funcoes": [
+        "Compressão abdominal (principal)",
+        "Aumento da pressão intra-abdominal",
+        "Estabilização da coluna e da pelve"
+      ],
+      "obs": "Músculo abdominal mais profundo, atuando como uma cinta natural.",
+      "exercicio_ativo": "Vacuum abdominal, prancha isométrica mantendo o umbigo para dentro.",
+      "exercicio_passivo": "Exercícios de respiração diafragmática com relaxamento da parede abdominal."
+    },
+    {
+      "nome": "Eretor da Espinha",
+      "localizacao": ["TRONCO E CORE", "DORSO"],
+      "funcoes": [
+        "Extensão da coluna (bilateral)",
+        "Inclinação lateral do tronco (unilateral)",
+        "Manutenção da postura ereta"
+      ],
+      "obs": "Grupo que se estende longitudinalmente da pelve até a região cervical (iliocostal, longuíssimo e espinal).",
+      "exercicio_ativo": "Hiperextensão lombar, good morning, deadlift técnico.",
+      "exercicio_passivo": "Flexão anterior do tronco deixando a gravidade alongar a musculatura."
+    },
+    {
+      "nome": "Multífido",
+      "localizacao": ["TRONCO E CORE", "DORSO"],
+      "funcoes": [
+        "Extensão da coluna, principalmente na região lombar",
+        "Rotação contralateral segmentar da coluna",
+        "Estabilização intervertebral"
+      ],
+      "obs": "Músculo profundo, essencial para a estabilidade lombar.",
+      "exercicio_ativo": "Bird dog, superman isométrico.",
+      "exercicio_passivo": "Mobilizações e alongamentos suaves da coluna vertebral."
+    },
+    {
+      "nome": "Quadrado Lombar",
+      "localizacao": ["TRONCO E CORE", "DORSO"],
+      "funcoes": [
+        "Flexão lateral do tronco",
+        "Auxílio na extensão lombar (bilateral)",
+        "Estabilização da 12ª costela durante a respiração",
+        "Elevação hemipélvica (hiking do quadril)"
+      ],
+      "obs": "Freqüentemente tenso em quadros de lombalgia.",
+      "exercicio_ativo": "Side plank, suitcase carry (carregar peso apenas de um lado).",
+      "exercicio_passivo": "Alongamento lateral em pé ou sentado, inclinando o tronco para o lado oposto."
+    },
+    {
+      "nome": "Latíssimo do Dorso",
+      "localizacao": ["TRONCO E CORE", "DORSO"],
+      "funcoes": [
+        "Adução do ombro",
+        "Extensão do ombro",
+        "Rotação medial do ombro",
+        "Auxílio na depressão da cintura escapular quando o braço está fixo/elevado"
+      ],
+      "obs": "Grande músculo em forma de asa no dorso.",
+      "exercicio_ativo": "Barra fixa, puxada na frente, remada curvada.",
+      "exercicio_passivo": "Alongamento com braço elevado e tronco inclinado para o lado oposto."
+    },
+    {
+      "nome": "Trapézio",
+      "localizacao": ["TRONCO E CORE", "DORSO"],
+      "funcoes": [
+        "Porção superior: elevação da escápula",
+        "Porção superior: rotação superior da escápula (com porções média e inferior)",
+        "Porção superior: extensão cervical (bilateral)",
+        "Porção superior: rotação contralateral da cabeça e inclinação ipsilateral (unilateral)",
+        "Porção média: retração (adução) da escápula",
+        "Porção média: estabilização da escápula",
+        "Porção inferior: depressão da escápula",
+        "Porção inferior: rotação superior da escápula (com a porção superior)"
+      ],
+      "obs": "Músculo em formato de losango; porção superior costuma apresentar muita tensão.",
+      "exercicio_ativo": "Encolhimento de ombros (porção superior), remadas (porção média), depressão com puxada ou dips (porção inferior).",
+      "exercicio_passivo": "Alongamento cervical lateral com inclinação e rotação controlada da cabeça."
+    },
+    {
+      "nome": "Romboides (Maior e Menor)",
+      "localizacao": ["TRONCO E CORE", "DORSO"],
+      "funcoes": [
+        "Retração (adução) da escápula",
+        "Elevação leve da escápula",
+        "Rotação inferior da escápula"
+      ],
+      "obs": "Situados entre a coluna vertebral e a borda medial da escápula; importantes para postura.",
+      "exercicio_ativo": "Remada com elástico, face pull, remada baixa.",
+      "exercicio_passivo": "Autoabraço com braços cruzados à frente, promovendo alongamento entre escápulas."
+    },
+    {
+      "nome": "Diafragma",
+      "localizacao": ["TRONCO E CORE", "MÚSCULOS RESPIRATÓRIOS"],
+      "funcoes": [
+        "Principal músculo da inspiração",
+        "Aumento da pressão intra-abdominal auxiliando na estabilidade do core"
+      ],
+      "obs": "Cúpula muscular que separa cavidades torácica e abdominal.",
+      "exercicio_ativo": "Respiração diafragmática com expansão abdominal, exercícios respiratórios (como pranayama).",
+      "exercicio_passivo": "Técnicas de liberação miofascial na região costal e abdominal."
+    },
+    {
+      "nome": "Intercostais Externos",
+      "localizacao": ["TRONCO E CORE", "MÚSCULOS RESPIRATÓRIOS"],
+      "funcoes": [
+        "Elevação das costelas durante a inspiração",
+        "Aumento do diâmetro torácico"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Respiração profunda com foco na expansão lateral do tórax.",
+      "exercicio_passivo": "Mobilização costal suave realizada manualmente."
+    },
+    {
+      "nome": "Intercostais Internos",
+      "localizacao": ["TRONCO E CORE", "MÚSCULOS RESPIRATÓRIOS"],
+      "funcoes": [
+        "Depressão das costelas na expiração forçada",
+        "Auxílio na compressão do gradil torácico"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Expiração forçada, soprar ar contra resistência (por exemplo, com lábios semicerrados).",
+      "exercicio_passivo": "Compressão torácica leve durante expirações assistidas."
+    },
+    {
+      "nome": "Supraespinal",
+      "localizacao": ["OMBRO E CINTURA ESCAPULAR", "MANGUITO ROTADOR"],
+      "funcoes": [
+        "Inicia a abdução do ombro de 0 a aproximadamente 15 graus",
+        "Estabilização da cabeça umeral na cavidade glenoide"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Abdução de ombro com halteres leves, exercícios tipo lata vazia/cheia.",
+      "exercicio_passivo": "Mobilização glenoumeral com abdução suave do ombro."
+    },
+    {
+      "nome": "Infraespinal",
+      "localizacao": ["OMBRO E CINTURA ESCAPULAR", "MANGUITO ROTADOR"],
+      "funcoes": [
+        "Rotação lateral (externa) do ombro",
+        "Estabilização posterior da articulação glenoumeral"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Rotação externa com elástico ao lado do corpo ou a 90 graus de abdução.",
+      "exercicio_passivo": "Alongamento em rotação interna, como no sleeper stretch."
+    },
+    {
+      "nome": "Redondo Menor",
+      "localizacao": ["OMBRO E CINTURA ESCAPULAR", "MANGUITO ROTADOR"],
+      "funcoes": ["Rotação lateral do ombro", "Pequena adução do ombro"],
+      "obs": "Sinergista do músculo infraespinal.",
+      "exercicio_ativo": "Rotação externa em 90 graus de abdução.",
+      "exercicio_passivo": "Alongamento em adução horizontal com o braço cruzado à frente do tronco."
+    },
+    {
+      "nome": "Subescapular",
+      "localizacao": ["OMBRO E CINTURA ESCAPULAR", "MANGUITO ROTADOR"],
+      "funcoes": [
+        "Rotação medial (interna) do ombro",
+        "Estabilização anterior da cabeça umeral"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Rotação interna com elástico, puxando a mão em direção ao abdome.",
+      "exercicio_passivo": "Rotação externa passiva do ombro."
+    },
+    {
+      "nome": "Deltoide",
+      "localizacao": [
+        "OMBRO E CINTURA ESCAPULAR",
+        "MÚSCULOS SUPERFICIAIS DO OMBRO"
+      ],
+      "funcoes": [
+        "Porção anterior: flexão do ombro",
+        "Porção anterior: rotação medial do ombro",
+        "Porção anterior: adução horizontal do ombro",
+        "Porção média: abdução do ombro (principalmente entre 15 e 90 graus)",
+        "Porção média: estabilização da articulação do ombro",
+        "Porção posterior: extensão do ombro",
+        "Porção posterior: rotação lateral do ombro",
+        "Porção posterior: abdução horizontal"
+      ],
+      "obs": "Responsável pelo contorno arredondado do ombro.",
+      "exercicio_ativo": "Elevação frontal (porção anterior), elevação lateral (porção média), crucifixo invertido (porção posterior).",
+      "exercicio_passivo": "Alongamento com o braço cruzado à frente do corpo."
+    },
+    {
+      "nome": "Peitoral Maior",
+      "localizacao": [
+        "OMBRO E CINTURA ESCAPULAR",
+        "MÚSCULOS SUPERFICIAIS DO OMBRO"
+      ],
+      "funcoes": [
+        "Porção clavicular: flexão do ombro de 0 a cerca de 60 graus",
+        "Porção clavicular: adução horizontal do ombro",
+        "Porção esternocostal: extensão do ombro a partir de posição fletida até neutro",
+        "Porção esternocostal: adução do ombro",
+        "Ambas as porções: rotação medial do ombro"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Supino reto ou inclinado, flexões de braço, crossover.",
+      "exercicio_passivo": "Alongamento na porta com ombro em abdução e rotação externa."
+    },
+    {
+      "nome": "Peitoral Menor",
+      "localizacao": [
+        "OMBRO E CINTURA ESCAPULAR",
+        "MÚSCULOS SUPERFICIAIS DO OMBRO"
+      ],
+      "funcoes": [
+        "Protração da escápula",
+        "Depressão da escápula",
+        "Rotação inferior da escápula",
+        "Auxílio na inspiração forçada ao elevar as costelas quando a escápula está fixa"
+      ],
+      "obs": "Músculo profundo em relação ao peitoral maior.",
+      "exercicio_ativo": "Push-up plus com ênfase em protração escapular, dips.",
+      "exercicio_passivo": "Alongamento com apoio do braço para trás e abertura de peito."
+    },
+    {
+      "nome": "Serrátil Anterior",
+      "localizacao": [
+        "OMBRO E CINTURA ESCAPULAR",
+        "MÚSCULOS SUPERFICIAIS DO OMBRO"
+      ],
+      "funcoes": [
+        "Protração da escápula",
+        "Rotação superior da escápula",
+        "Fixação da escápula contra o gradil costal"
+      ],
+      "obs": "Fraqueza acentuada leva à escápula alada.",
+      "exercicio_ativo": "Push-up plus, wall slides, protração com elástico.",
+      "exercicio_passivo": "Mobilização manual da escápula."
+    },
+    {
+      "nome": "Redondo Maior",
+      "localizacao": [
+        "OMBRO E CINTURA ESCAPULAR",
+        "MÚSCULOS SUPERFICIAIS DO OMBRO"
+      ],
+      "funcoes": [
+        "Adução do ombro",
+        "Rotação medial do ombro",
+        "Extensão do ombro"
+      ],
+      "obs": "Às vezes chamado de latíssimo pequeno, embora não faça parte do manguito rotador.",
+      "exercicio_ativo": "Pull-down, remada baixa, puxada unilateral.",
+      "exercicio_passivo": "Alongamento com braço elevado e inclinação do tronco."
+    },
+    {
+      "nome": "Bíceps Braquial",
+      "localizacao": ["BRAÇO", "COMPARTIMENTO ANTERIOR"],
+      "funcoes": [
+        "Flexão do cotovelo",
+        "Supinação do antebraço",
+        "Flexão do ombro (principalmente a cabeça longa)"
+      ],
+      "obs": "A cabeça longa cruza a articulação do ombro.",
+      "exercicio_ativo": "Rosca direta, chin-up com pegada supinada.",
+      "exercicio_passivo": "Extensão do cotovelo com antebraço em pronação."
+    },
+    {
+      "nome": "Braquial",
+      "localizacao": ["BRAÇO", "COMPARTIMENTO ANTERIOR"],
+      "funcoes": [
+        "Flexão do cotovelo (principal flexor, independente da posição do antebraço)"
+      ],
+      "obs": "Músculo profundo em relação ao bíceps braquial.",
+      "exercicio_ativo": "Rosca martelo, rosca inversa.",
+      "exercicio_passivo": "Extensão completa do cotovelo."
+    },
+    {
+      "nome": "Coracobraquial",
+      "localizacao": ["BRAÇO", "COMPARTIMENTO ANTERIOR"],
+      "funcoes": ["Flexão do ombro", "Adução do ombro"],
+      "obs": "Localiza-se próximo ao plexo braquial.",
+      "exercicio_ativo": "Flexão de ombro com adução (elevação do halter em diagonal à frente).",
+      "exercicio_passivo": "Extensão com leve abdução do ombro."
+    },
+    {
+      "nome": "Tríceps Braquial",
+      "localizacao": ["BRAÇO", "COMPARTIMENTO POSTERIOR"],
+      "funcoes": [
+        "Extensão do cotovelo (todas as cabeças)",
+        "Extensão do ombro (cabeça longa)",
+        "Adução do ombro (cabeça longa)"
+      ],
+      "obs": "Apenas a cabeça longa cruza a articulação do ombro.",
+      "exercicio_ativo": "Tríceps na polia, dips, flexão de braço com pegada fechada.",
+      "exercicio_passivo": "Flexão do cotovelo associada à flexão do ombro (mão atrás da cabeça)."
+    },
+    {
+      "nome": "Ancôneo",
+      "localizacao": ["BRAÇO", "COMPARTIMENTO POSTERIOR"],
+      "funcoes": [
+        "Auxílio na extensão do cotovelo",
+        "Estabilização da articulação do cotovelo"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Extensão de cotovelo com carga leve.",
+      "exercicio_passivo": "Flexão passiva do cotovelo."
+    },
+    {
+      "nome": "Flexor Radial do Carpo",
+      "localizacao": ["ANTEBRAÇO", "FLEXORES DO PUNHO E DEDOS"],
+      "funcoes": ["Flexão do punho", "Desvio radial (abdução) do punho"],
+      "obs": "",
+      "exercicio_ativo": "Flexão de punho com halter, palma da mão voltada para cima.",
+      "exercicio_passivo": "Extensão do punho com leve desvio ulnar."
+    },
+    {
+      "nome": "Flexor Ulnar do Carpo",
+      "localizacao": ["ANTEBRAÇO", "FLEXORES DO PUNHO E DEDOS"],
+      "funcoes": ["Flexão do punho", "Desvio ulnar (adução) do punho"],
+      "obs": "",
+      "exercicio_ativo": "Flexão de punho com ênfase na borda ulnar.",
+      "exercicio_passivo": "Extensão de punho com desvio radial."
+    },
+    {
+      "nome": "Palmar Longo",
+      "localizacao": ["ANTEBRAÇO", "FLEXORES DO PUNHO E DEDOS"],
+      "funcoes": [
+        "Flexão fraca do punho",
+        "Tensionamento da aponeurose palmar"
+      ],
+      "obs": "Ausente em cerca de 10 a 15% da população.",
+      "exercicio_ativo": "Apertar bola de borracha ou bolinha de tênis.",
+      "exercicio_passivo": "Extensão passiva do punho e dos dedos."
+    },
+    {
+      "nome": "Flexor Superficial dos Dedos",
+      "localizacao": ["ANTEBRAÇO", "FLEXORES DO PUNHO E DEDOS"],
+      "funcoes": [
+        "Flexão das articulações interfalângicas proximais (IFP) dos dedos 2 a 5",
+        "Flexão das metacarpofalângicas (MCF) dos dedos 2 a 5",
+        "Flexão auxiliar do punho"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Realizar \"garra\" sem flexionar as articulações interfalângicas distais.",
+      "exercicio_passivo": "Extensão dos dedos mantendo o punho em posição neutra."
+    },
+    {
+      "nome": "Flexor Profundo dos Dedos",
+      "localizacao": ["ANTEBRAÇO", "FLEXORES DO PUNHO E DEDOS"],
+      "funcoes": [
+        "Flexão das articulações interfalângicas distais (IFD) dos dedos 2 a 5",
+        "Auxílio na flexão das IFP, MCF e do punho"
+      ],
+      "obs": "Único músculo flexor das falanges distais dos dedos 2 a 5.",
+      "exercicio_ativo": "Flexionar apenas as pontas dos dedos contra resistência.",
+      "exercicio_passivo": "Extensão completa dos dedos."
+    },
+    {
+      "nome": "Flexor Longo do Polegar",
+      "localizacao": ["ANTEBRAÇO", "FLEXORES DO PUNHO E DEDOS"],
+      "funcoes": [
+        "Flexão da articulação interfalângica (IF) do polegar",
+        "Auxílio na flexão da metacarpofalângica (MF) do polegar",
+        "Auxílio na flexão do punho"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Pinça forte com o polegar contra resistência.",
+      "exercicio_passivo": "Extensão passiva do polegar."
+    },
+    {
+      "nome": "Extensor Radial Longo do Carpo",
+      "localizacao": ["ANTEBRAÇO", "EXTENSORES DO PUNHO E DEDOS"],
+      "funcoes": ["Extensão do punho", "Desvio radial do punho"],
+      "obs": "",
+      "exercicio_ativo": "Extensão de punho com halter, antebraço em pronação.",
+      "exercicio_passivo": "Flexão de punho com desvio ulnar."
+    },
+    {
+      "nome": "Extensor Radial Curto do Carpo",
+      "localizacao": ["ANTEBRAÇO", "EXTENSORES DO PUNHO E DEDOS"],
+      "funcoes": ["Extensão do punho", "Auxílio no desvio radial do punho"],
+      "obs": "",
+      "exercicio_ativo": "Rosca inversa de punho (ênfase na extensão).",
+      "exercicio_passivo": "Flexão passiva do punho."
+    },
+    {
+      "nome": "Extensor Ulnar do Carpo",
+      "localizacao": ["ANTEBRAÇO", "EXTENSORES DO PUNHO E DEDOS"],
+      "funcoes": ["Extensão do punho", "Desvio ulnar do punho"],
+      "obs": "",
+      "exercicio_ativo": "Extensão de punho com foco na borda ulnar.",
+      "exercicio_passivo": "Flexão de punho com desvio radial."
+    },
+    {
+      "nome": "Extensor Comum dos Dedos",
+      "localizacao": ["ANTEBRAÇO", "EXTENSORES DO PUNHO E DEDOS"],
+      "funcoes": [
+        "Extensão das metacarpofalângicas (MCF) dos dedos 2 a 5",
+        "Auxílio na extensão das interfalângicas proximais e distais",
+        "Extensão acessória do punho"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Abrir a mão contra resistência elástica.",
+      "exercicio_passivo": "Flexão dos dedos em punho."
+    },
+    {
+      "nome": "Extensor do Indicador",
+      "localizacao": ["ANTEBRAÇO", "EXTENSORES DO PUNHO E DEDOS"],
+      "funcoes": [
+        "Extensão isolada do 2º dedo",
+        "Auxílio na extensão do punho"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Estender somente o indicador contra resistência.",
+      "exercicio_passivo": "Flexão passiva do indicador."
+    },
+    {
+      "nome": "Extensor do Dedo Mínimo",
+      "localizacao": ["ANTEBRAÇO", "EXTENSORES DO PUNHO E DEDOS"],
+      "funcoes": ["Extensão do 5º dedo", "Auxílio na extensão do punho"],
+      "obs": "",
+      "exercicio_ativo": "Extensão isolada do dedo mínimo contra resistência.",
+      "exercicio_passivo": "Flexão passiva do dedo mínimo."
+    },
+    {
+      "nome": "Abdutor Longo do Polegar",
+      "localizacao": ["ANTEBRAÇO", "MÚSCULOS EXTRÍNSECOS DO POLEGAR"],
+      "funcoes": [
+        "Abdução do polegar no plano do primeiro metacarpo",
+        "Auxílio na extensão do polegar"
+      ],
+      "obs": "Contribui para a borda da tabaqueira anatômica.",
+      "exercicio_ativo": "Abdução resistida do polegar.",
+      "exercicio_passivo": "Adução suave do polegar."
+    },
+    {
+      "nome": "Extensor Curto do Polegar",
+      "localizacao": ["ANTEBRAÇO", "MÚSCULOS EXTRÍNSECOS DO POLEGAR"],
+      "funcoes": [
+        "Extensão da articulação metacarpofalângica (MF) do polegar",
+        "Auxílio na abdução do polegar"
+      ],
+      "obs": "Sinergista do abdutor longo do polegar.",
+      "exercicio_ativo": "Estender o polegar contra resistência elástica.",
+      "exercicio_passivo": "Flexão da MF do polegar."
+    },
+    {
+      "nome": "Extensor Longo do Polegar",
+      "localizacao": ["ANTEBRAÇO", "MÚSCULOS EXTRÍNSECOS DO POLEGAR"],
+      "funcoes": [
+        "Extensão da articulação interfalângica (IF) do polegar",
+        "Extensão da MF do polegar",
+        "Auxílio na extensão do punho"
+      ],
+      "obs": "Forma a outra borda da tabaqueira anatômica.",
+      "exercicio_ativo": "Realizar \"joinha\" contra resistência.",
+      "exercicio_passivo": "Flexão completa do polegar."
+    },
+    {
+      "nome": "Pronador Redondo",
+      "localizacao": ["ANTEBRAÇO", "PRONADORES E SUPINADORES"],
+      "funcoes": ["Pronação do antebraço", "Flexão fraca do cotovelo"],
+      "obs": "",
+      "exercicio_ativo": "Pronação do antebraço com halter ou elástico.",
+      "exercicio_passivo": "Supinação passiva do antebraço."
+    },
+    {
+      "nome": "Pronador Quadrado",
+      "localizacao": ["ANTEBRAÇO", "PRONADORES E SUPINADORES"],
+      "funcoes": [
+        "Pronação do antebraço (principal em posição neutra)",
+        "Estabilização da articulação radioulnar distal"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Pronação resistida do antebraço em posição neutra.",
+      "exercicio_passivo": "Supinação passiva do antebraço."
+    },
+    {
+      "nome": "Supinador",
+      "localizacao": ["ANTEBRAÇO", "PRONADORES E SUPINADORES"],
+      "funcoes": [
+        "Supinação do antebraço, especialmente com o cotovelo estendido"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Supinação do antebraço com halter ou elástico.",
+      "exercicio_passivo": "Pronação passiva do antebraço."
+    },
+    {
+      "nome": "Braquiorradial",
+      "localizacao": ["ANTEBRAÇO", "PRONADORES E SUPINADORES"],
+      "funcoes": [
+        "Flexão do cotovelo com o antebraço em posição neutra (polegar para cima)",
+        "Auxilia a levar o antebraço de pronação para neutro e de supinação para neutro"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Rosca martelo.",
+      "exercicio_passivo": "Extensão passiva do cotovelo."
+    },
+    {
+      "nome": "Iliopsoas",
+      "localizacao": ["QUADRIL E PELVE", "FLEXORES DO QUADRIL"],
+      "funcoes": [
+        "Flexão do quadril (principal)",
+        "Auxílio na rotação lateral do quadril",
+        "Psoas maior pode auxiliar na flexão lateral da coluna lombar"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Elevação de joelho (marches), leg raises.",
+      "exercicio_passivo": "Alongamento em afundo, estendendo o quadril."
+    },
+    {
+      "nome": "Psoas Menor",
+      "localizacao": ["QUADRIL E PELVE", "FLEXORES DO QUADRIL"],
+      "funcoes": [
+        "Flexão leve do tronco",
+        "Pode contribuir para a retroversão pélvica"
+      ],
+      "obs": "Ausente em cerca de 40% das pessoas.",
+      "exercicio_ativo": "Abdominais inferiores suaves.",
+      "exercicio_passivo": "Extensão lombar em decúbito ventral."
+    },
+    {
+      "nome": "Reto Femoral",
+      "localizacao": [
+        "QUADRIL E PELVE",
+        "FLEXORES DO QUADRIL",
+        "COXA - QUADRÍCEPS"
+      ],
+      "funcoes": ["Flexão do quadril", "Extensão do joelho"],
+      "obs": "Músculo biarticular que cruza quadril e joelho.",
+      "exercicio_ativo": "Chutes frontais, leg raise com joelho estendido, cadeira extensora.",
+      "exercicio_passivo": "Alongamento em posição de corredor, com joelho fletido e quadril estendido."
+    },
+    {
+      "nome": "Sartório",
+      "localizacao": ["QUADRIL E PELVE", "FLEXORES DO QUADRIL"],
+      "funcoes": [
+        "Flexão do quadril",
+        "Abdução do quadril",
+        "Rotação lateral do quadril",
+        "Flexão do joelho"
+      ],
+      "obs": "Considerado o músculo mais longo do corpo.",
+      "exercicio_ativo": "Posição de \"alfaiate\" ativa (sentar em borboleta e manter contração).",
+      "exercicio_passivo": "Extensão do quadril com adução e rotação medial."
+    },
+    {
+      "nome": "Tensor da Fáscia Lata",
+      "localizacao": ["QUADRIL E PELVE", "FLEXORES DO QUADRIL"],
+      "funcoes": [
+        "Flexão do quadril",
+        "Abdução do quadril",
+        "Rotação medial do quadril",
+        "Estabilização lateral do joelho via trato iliotibial"
+      ],
+      "obs": "Atua sobre o joelho de forma indireta por meio da fáscia lata e do trato iliotibial.",
+      "exercicio_ativo": "Abdução de quadril em decúbito lateral.",
+      "exercicio_passivo": "Alongamento do trato iliotibial em pé ou deitado, cruzando a perna à frente do corpo."
+    },
+    {
+      "nome": "Glúteo Máximo",
+      "localizacao": ["QUADRIL E PELVE", "EXTENSORES DO QUADRIL"],
+      "funcoes": [
+        "Extensão do quadril (principal)",
+        "Rotação lateral do quadril",
+        "Fibras superiores: abdução do quadril",
+        "Fibras inferiores: adução do quadril"
+      ],
+      "obs": "Um dos músculos mais potentes do corpo humano.",
+      "exercicio_ativo": "Hip thrust, ponte, agachamento, subida em banco.",
+      "exercicio_passivo": "Flexão do quadril levando o joelho em direção ao peito."
+    },
+    {
+      "nome": "Bíceps Femoral",
+      "localizacao": [
+        "QUADRIL E PELVE",
+        "EXTENSORES DO QUADRIL",
+        "ISQUIOTIBIAIS"
+      ],
+      "funcoes": [
+        "Flexão do joelho",
+        "Extensão do quadril (cabeça longa)",
+        "Rotação lateral da perna quando o joelho está fletido"
+      ],
+      "obs": "A cabeça longa é biarticular (quadril e joelho); a cabeça curta atua apenas no joelho.",
+      "exercicio_ativo": "Stiff, mesa flexora, flexão nórdica.",
+      "exercicio_passivo": "Elevação da perna estendida (straight leg raise)."
+    },
+    {
+      "nome": "Semitendíneo",
+      "localizacao": [
+        "QUADRIL E PELVE",
+        "EXTENSORES DO QUADRIL",
+        "ISQUIOTIBIAIS"
+      ],
+      "funcoes": [
+        "Flexão do joelho",
+        "Extensão do quadril",
+        "Rotação medial da perna com o joelho fletido"
+      ],
+      "obs": "Músculo biarticular dos isquiotibiais.",
+      "exercicio_ativo": "Stiff, mesa flexora, exercícios de flexão nórdica.",
+      "exercicio_passivo": "Elevação de perna estendida com foco em alongar cadeia posterior."
+    },
+    {
+      "nome": "Semimembranáceo",
+      "localizacao": [
+        "QUADRIL E PELVE",
+        "EXTENSORES DO QUADRIL",
+        "ISQUIOTIBIAIS"
+      ],
+      "funcoes": [
+        "Flexão do joelho",
+        "Extensão do quadril",
+        "Rotação medial da perna com o joelho fletido"
+      ],
+      "obs": "Músculo profundo em relação ao semitendíneo, também biarticular.",
+      "exercicio_ativo": "Stiff, mesa flexora, flexões de joelho contra resistência.",
+      "exercicio_passivo": "Alongamento da cadeia posterior com joelho em extensão."
+    },
+    {
+      "nome": "Glúteo Médio",
+      "localizacao": ["QUADRIL E PELVE", "ABDUTORES DO QUADRIL"],
+      "funcoes": [
+        "Abdução do quadril",
+        "Rotação medial do quadril (fibras anteriores)",
+        "Rotação lateral do quadril (fibras posteriores)",
+        "Estabilização pélvica na marcha, prevenindo queda do quadril (sinal de Trendelenburg)"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Abdução de quadril em decúbito lateral, exercícios tipo clamshell.",
+      "exercicio_passivo": "Adução cruzada da perna em decúbito lateral ou dorsal."
+    },
+    {
+      "nome": "Glúteo Mínimo",
+      "localizacao": ["QUADRIL E PELVE", "ABDUTORES DO QUADRIL"],
+      "funcoes": [
+        "Abdução do quadril",
+        "Rotação medial do quadril",
+        "Estabilização da articulação do quadril"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Abdução de quadril com rotação medial.",
+      "exercicio_passivo": "Adução com leve rotação lateral do quadril."
+    },
+    {
+      "nome": "Piriforme",
+      "localizacao": ["QUADRIL E PELVE", "ABDUTORES DO QUADRIL"],
+      "funcoes": [
+        "Rotação lateral do quadril em posição neutra",
+        "Abdução do quadril quando este está fletido"
+      ],
+      "obs": "Mantém relação íntima com o nervo ciático, podendo estar envolvido na síndrome do piriforme.",
+      "exercicio_ativo": "Rotação lateral do quadril em posição sentada.",
+      "exercicio_passivo": "Alongamento em posição de figura 4."
+    },
+    {
+      "nome": "Adutor Longo",
+      "localizacao": ["QUADRIL E PELVE", "ADUTORES DO QUADRIL"],
+      "funcoes": [
+        "Adução do quadril (principal)",
+        "Auxílio na flexão do quadril"
+      ],
+      "obs": "Músculo adutor mais superficial.",
+      "exercicio_ativo": "Adução de quadril com cabo ou elástico.",
+      "exercicio_passivo": "Abertura de pernas em abdução."
+    },
+    {
+      "nome": "Adutor Curto",
+      "localizacao": ["QUADRIL E PELVE", "ADUTORES DO QUADRIL"],
+      "funcoes": ["Adução do quadril", "Auxílio na flexão do quadril"],
+      "obs": "",
+      "exercicio_ativo": "Compressão de bola ou almofada entre os joelhos (squeeze).",
+      "exercicio_passivo": "Alongamento em posição de borboleta."
+    },
+    {
+      "nome": "Adutor Magno",
+      "localizacao": ["QUADRIL E PELVE", "ADUTORES DO QUADRIL"],
+      "funcoes": [
+        "Adução potente do quadril",
+        "Porção posterior: extensão do quadril",
+        "Porção anterior: flexão leve do quadril"
+      ],
+      "obs": "Maior dos adutores, apresenta o hiato dos adutores por onde passa a artéria femoral.",
+      "exercicio_ativo": "Agachamento sumô, adução resistente.",
+      "exercicio_passivo": "Alongamentos progressivos em abdução, como o espacate lateral."
+    },
+    {
+      "nome": "Grácil",
+      "localizacao": ["QUADRIL E PELVE", "ADUTORES DO QUADRIL"],
+      "funcoes": [
+        "Adução do quadril",
+        "Flexão do joelho",
+        "Rotação medial da perna com o joelho fletido"
+      ],
+      "obs": "Único adutor biarticular atuando no quadril e joelho.",
+      "exercicio_ativo": "Adução de quadril com joelho fletido.",
+      "exercicio_passivo": "Abdução com extensão do joelho."
+    },
+    {
+      "nome": "Pectíneo",
+      "localizacao": ["QUADRIL E PELVE", "ADUTORES DO QUADRIL"],
+      "funcoes": ["Adução do quadril", "Flexão do quadril"],
+      "obs": "Músculo de transição entre adutores e flexores do quadril.",
+      "exercicio_ativo": "Flexão de quadril associada à adução.",
+      "exercicio_passivo": "Extensão com abdução do quadril."
+    },
+    {
+      "nome": "Obturador Interno",
+      "localizacao": ["QUADRIL E PELVE", "ROTADORES LATERAIS PROFUNDOS"],
+      "funcoes": [
+        "Rotação lateral do quadril",
+        "Estabilização da cabeça femoral na cavidade acetabular"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Rotação lateral de quadril em decúbito dorsal ou prono.",
+      "exercicio_passivo": "Rotação medial passiva do quadril."
+    },
+    {
+      "nome": "Obturador Externo",
+      "localizacao": ["QUADRIL E PELVE", "ROTADORES LATERAIS PROFUNDOS"],
+      "funcoes": ["Rotação lateral do quadril", "Pequena adução do quadril"],
+      "obs": "",
+      "exercicio_ativo": "Rotação lateral de quadril contra resistência.",
+      "exercicio_passivo": "Rotação medial passiva do quadril."
+    },
+    {
+      "nome": "Gêmeo Superior",
+      "localizacao": ["QUADRIL E PELVE", "ROTADORES LATERAIS PROFUNDOS"],
+      "funcoes": [
+        "Rotação lateral do quadril",
+        "Estabilização da articulação coxofemoral"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Rotação lateral de quadril em prono.",
+      "exercicio_passivo": "Rotação medial passiva do quadril."
+    },
+    {
+      "nome": "Gêmeo Inferior",
+      "localizacao": ["QUADRIL E PELVE", "ROTADORES LATERAIS PROFUNDOS"],
+      "funcoes": [
+        "Rotação lateral do quadril",
+        "Estabilização da articulação coxofemoral"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Rotação lateral de quadril em prono.",
+      "exercicio_passivo": "Rotação medial passiva do quadril."
+    },
+    {
+      "nome": "Quadrado Femoral",
+      "localizacao": ["QUADRIL E PELVE", "ROTADORES LATERAIS PROFUNDOS"],
+      "funcoes": ["Rotação lateral do quadril", "Adução do quadril"],
+      "obs": "",
+      "exercicio_ativo": "Rotação lateral sentada com resistência.",
+      "exercicio_passivo": "Alongamento em rotação medial do quadril."
+    },
+    {
+      "nome": "Vasto Lateral",
+      "localizacao": ["COXA", "COMPARTIMENTO ANTERIOR - QUADRÍCEPS"],
+      "funcoes": ["Extensão do joelho", "Estabilização lateral da patela"],
+      "obs": "",
+      "exercicio_ativo": "Agachamento, leg press, cadeira extensora.",
+      "exercicio_passivo": "Flexão máxima do joelho."
+    },
+    {
+      "nome": "Vasto Medial",
+      "localizacao": ["COXA", "COMPARTIMENTO ANTERIOR - QUADRÍCEPS"],
+      "funcoes": [
+        "Extensão do joelho",
+        "Estabilização medial da patela, especialmente pelas fibras do VMO"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Extensão terminal do joelho (últimos 20–30 graus).",
+      "exercicio_passivo": "Flexão passiva do joelho."
+    },
+    {
+      "nome": "Vasto Intermédio",
+      "localizacao": ["COXA", "COMPARTIMENTO ANTERIOR - QUADRÍCEPS"],
+      "funcoes": ["Extensão do joelho"],
+      "obs": "Músculo profundo localizado sob o reto femoral.",
+      "exercicio_ativo": "Extensão isométrica do joelho.",
+      "exercicio_passivo": "Flexão profunda passiva do joelho."
+    },
+    {
+      "nome": "Tibial Anterior",
+      "localizacao": ["PERNA", "COMPARTIMENTO ANTERIOR"],
+      "funcoes": ["Dorsiflexão do tornozelo", "Inversão do pé"],
+      "obs": "Importante para evitar o pé caído durante a marcha.",
+      "exercicio_ativo": "Caminhar sobre os calcanhares.",
+      "exercicio_passivo": "Flexão plantar com eversão."
+    },
+    {
+      "nome": "Extensor Longo dos Dedos",
+      "localizacao": ["PERNA", "COMPARTIMENTO ANTERIOR"],
+      "funcoes": [
+        "Extensão dos dedos 2 a 5",
+        "Dorsiflexão do tornozelo",
+        "Eversão leve do pé"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Elevar os dedos dos pés do chão.",
+      "exercicio_passivo": "Flexão dos dedos dos pés."
+    },
+    {
+      "nome": "Extensor Longo do Hálux",
+      "localizacao": ["PERNA", "COMPARTIMENTO ANTERIOR"],
+      "funcoes": [
+        "Extensão do hálux",
+        "Dorsiflexão do tornozelo",
+        "Pequena inversão do pé"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Levantar o dedão do pé contra resistência.",
+      "exercicio_passivo": "Flexão do hálux."
+    },
+    {
+      "nome": "Fibular Terceiro",
+      "localizacao": ["PERNA", "COMPARTIMENTO ANTERIOR"],
+      "funcoes": ["Dorsiflexão do tornozelo", "Eversão do pé"],
+      "obs": "Presente na maioria das pessoas; sua ausência é considerada variação anatômica.",
+      "exercicio_ativo": "Dorsiflexão com eversão contra elástico.",
+      "exercicio_passivo": "Flexão plantar com inversão."
+    },
+    {
+      "nome": "Fibular Longo",
+      "localizacao": ["PERNA", "COMPARTIMENTO LATERAL"],
+      "funcoes": [
+        "Eversão do pé",
+        "Flexão plantar do tornozelo",
+        "Suporte ao arco transverso do pé"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Eversão do pé contra elástico, caminhar na areia em eversão leve.",
+      "exercicio_passivo": "Inversão passiva do pé."
+    },
+    {
+      "nome": "Fibular Curto",
+      "localizacao": ["PERNA", "COMPARTIMENTO LATERAL"],
+      "funcoes": ["Eversão do pé", "Flexão plantar fraca do tornozelo"],
+      "obs": "",
+      "exercicio_ativo": "Caminhar na borda lateral do pé com cuidado, eversão contra resistência.",
+      "exercicio_passivo": "Inversão passiva do pé."
+    },
+    {
+      "nome": "Gastrocnêmio",
+      "localizacao": ["PERNA", "COMPARTIMENTO POSTERIOR SUPERFICIAL"],
+      "funcoes": [
+        "Flexão plantar do tornozelo",
+        "Flexão do joelho",
+        "Importante para a propulsão na marcha e no salto"
+      ],
+      "obs": "Músculo biarticular que cruza joelho e tornozelo.",
+      "exercicio_ativo": "Elevação de panturrilha em pé, saltos.",
+      "exercicio_passivo": "Alongamento com joelho estendido, inclinando-se contra a parede."
+    },
+    {
+      "nome": "Sóleo",
+      "localizacao": ["PERNA", "COMPARTIMENTO POSTERIOR SUPERFICIAL"],
+      "funcoes": [
+        "Flexão plantar do tornozelo",
+        "Estabilização postural em ortostatismo"
+      ],
+      "obs": "Músculo monoarticular, resistente à fadiga, componente do tríceps sural.",
+      "exercicio_ativo": "Elevação de panturrilha sentado.",
+      "exercicio_passivo": "Dorsiflexão do tornozelo com joelho fletido."
+    },
+    {
+      "nome": "Plantar",
+      "localizacao": ["PERNA", "COMPARTIMENTO POSTERIOR SUPERFICIAL"],
+      "funcoes": [
+        "Flexão plantar fraca do tornozelo",
+        "Flexão fraca do joelho"
+      ],
+      "obs": "Músculo fino e vestigial, ausente em parte da população.",
+      "exercicio_ativo": "Exercícios de panturrilha com baixa carga.",
+      "exercicio_passivo": "Dorsiflexão passiva do tornozelo."
+    },
+    {
+      "nome": "Tibial Posterior",
+      "localizacao": ["PERNA", "COMPARTIMENTO POSTERIOR PROFUNDO"],
+      "funcoes": [
+        "Inversão do pé",
+        "Flexão plantar do tornozelo",
+        "Suporte do arco longitudinal medial do pé"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Elevação de calcanhar com leve inversão do pé.",
+      "exercicio_passivo": "Eversão associada à dorsiflexão do pé."
+    },
+    {
+      "nome": "Flexor Longo dos Dedos",
+      "localizacao": ["PERNA", "COMPARTIMENTO POSTERIOR PROFUNDO"],
+      "funcoes": [
+        "Flexão dos dedos 2 a 5",
+        "Flexão plantar do tornozelo",
+        "Inversão leve do pé"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Agarrar toalha ou bolinhas com os dedos dos pés.",
+      "exercicio_passivo": "Extensão dos dedos dos pés."
+    },
+    {
+      "nome": "Flexor Longo do Hálux",
+      "localizacao": ["PERNA", "COMPARTIMENTO POSTERIOR PROFUNDO"],
+      "funcoes": [
+        "Flexão do hálux",
+        "Flexão plantar do tornozelo",
+        "Inversão leve do pé",
+        "Importante na fase final de propulsão da marcha"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Flexão do dedão do pé contra resistência.",
+      "exercicio_passivo": "Extensão passiva do hálux."
+    },
+    {
+      "nome": "Poplíteo",
+      "localizacao": ["PERNA", "COMPARTIMENTO POSTERIOR PROFUNDO"],
+      "funcoes": [
+        "Inicia a flexão do joelho",
+        "Rotação medial da tíbia (ou rotação lateral do fêmur) para desbloquear o joelho em extensão completa"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Flexão inicial do joelho sem carga alta.",
+      "exercicio_passivo": "Extensão do joelho com leve rotação lateral."
+    },
+    {
+      "nome": "Extensor Curto dos Dedos",
+      "localizacao": ["PÉ", "MÚSCULOS DORSAIS"],
+      "funcoes": [
+        "Extensão das metatarsofalângicas (MTF) e interfalângicas proximais (IFP) dos dedos 2 a 4",
+        "Auxílio ao extensor longo dos dedos"
+      ],
+      "obs": "Um dos principais músculos intrínsecos dorsais do pé.",
+      "exercicio_ativo": "Elevar os dedos 2 a 4.",
+      "exercicio_passivo": "Flexão passiva dos dedos."
+    },
+    {
+      "nome": "Extensor Curto do Hálux",
+      "localizacao": ["PÉ", "MÚSCULOS DORSAIS"],
+      "funcoes": ["Extensão da metatarsofalângica (MF) do hálux"],
+      "obs": "",
+      "exercicio_ativo": "Elevar o dedão sem elevar os outros dedos.",
+      "exercicio_passivo": "Flexão do hálux."
+    },
+    {
+      "nome": "Abdutor do Hálux",
+      "localizacao": ["PÉ", "PLANTARES - 1ª CAMADA"],
+      "funcoes": ["Abdução do hálux", "Flexão da MF do hálux"],
+      "obs": "",
+      "exercicio_ativo": "Afastar o dedão do 2º dedo.",
+      "exercicio_passivo": "Adução passiva do hálux."
+    },
+    {
+      "nome": "Flexor Curto dos Dedos",
+      "localizacao": ["PÉ", "PLANTARES - 1ª CAMADA"],
+      "funcoes": [
+        "Flexão das interfalângicas proximais (IFP) dos dedos 2 a 5",
+        "Auxílio ao suporte do arco plantar"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Flexionar os dedos dos pés sem envolver demais as pontas.",
+      "exercicio_passivo": "Extensão dos dedos."
+    },
+    {
+      "nome": "Abdutor do Dedo Mínimo",
+      "localizacao": ["PÉ", "PLANTARES - 1ª CAMADA"],
+      "funcoes": ["Abdução do 5º dedo do pé", "Flexão da MF do dedo mínimo"],
+      "obs": "",
+      "exercicio_ativo": "Afastar o 5º dedo dos demais.",
+      "exercicio_passivo": "Adução passiva do 5º dedo."
+    },
+    {
+      "nome": "Quadrado Plantar",
+      "localizacao": ["PÉ", "PLANTARES - 2ª CAMADA"],
+      "funcoes": [
+        "Auxilia o flexor longo dos dedos na flexão dos dedos",
+        "Corrige a tração oblíqua dos tendões, tornando-a mais reta"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Flexão dos dedos contra resistência.",
+      "exercicio_passivo": "Extensão dos dedos."
+    },
+    {
+      "nome": "Lumbricais",
+      "localizacao": ["PÉ", "PLANTARES - 2ª CAMADA"],
+      "funcoes": [
+        "Flexão das metatarsofalângicas (MTF)",
+        "Extensão das interfalângicas (IFP e IFD)"
+      ],
+      "obs": "São quatro músculos lumbricais nos pés.",
+      "exercicio_ativo": "Posição intrínseca plus: MTF fletidas com IF estendidas.",
+      "exercicio_passivo": "Hiperextensão das MTF com flexão das IF (posição oposta)."
+    },
+    {
+      "nome": "Flexor Curto do Hálux",
+      "localizacao": ["PÉ", "PLANTARES - 3ª CAMADA"],
+      "funcoes": ["Flexão da MF do hálux", "Suporte ao arco medial do pé"],
+      "obs": "Possui dois ventres musculares com ossos sesamoides.",
+      "exercicio_ativo": "Flexão do dedão do pé.",
+      "exercicio_passivo": "Extensão da MF do hálux."
+    },
+    {
+      "nome": "Adutor do Hálux",
+      "localizacao": ["PÉ", "PLANTARES - 3ª CAMADA"],
+      "funcoes": [
+        "Adução do hálux",
+        "Flexão da MF do hálux",
+        "Suporte ao arco transverso do pé"
+      ],
+      "obs": "Possui cabeça oblíqua e cabeça transversa.",
+      "exercicio_ativo": "Aproximar o dedão do 2º dedo.",
+      "exercicio_passivo": "Abdução passiva do hálux."
+    },
+    {
+      "nome": "Flexor Curto do Dedo Mínimo",
+      "localizacao": ["PÉ", "PLANTARES - 3ª CAMADA"],
+      "funcoes": ["Flexão da MF do 5º dedo do pé"],
+      "obs": "",
+      "exercicio_ativo": "Flexão isolada do mindinho do pé.",
+      "exercicio_passivo": "Extensão da MF do dedo mínimo."
+    },
+    {
+      "nome": "Interósseos Plantares",
+      "localizacao": ["PÉ", "PLANTARES - 4ª CAMADA"],
+      "funcoes": [
+        "Adução dos dedos 3 a 5 em direção ao 2º dedo",
+        "Flexão das MTF",
+        "Extensão das IF"
+      ],
+      "obs": "Três músculos interósseos plantares, lembrados pela sigla PAD (Plantar ADução).",
+      "exercicio_ativo": "Juntar os dedos dos pés.",
+      "exercicio_passivo": "Afastar manualmente os dedos dos pés."
+    },
+    {
+      "nome": "Interósseos Dorsais",
+      "localizacao": ["PÉ", "PLANTARES - 4ª CAMADA"],
+      "funcoes": [
+        "Abdução dos dedos em relação ao 2º dedo",
+        "Flexão das MTF",
+        "Extensão das IF"
+      ],
+      "obs": "Quatro músculos interósseos dorsais, lembrados pela sigla DAB (DOrsal ABdução).",
+      "exercicio_ativo": "Abrir os dedos dos pés.",
+      "exercicio_passivo": "Aproximar os dedos manualmente."
+    },
+    {
+      "nome": "Masseter",
+      "localizacao": [
+        "MÚSCULOS ACESSÓRIOS E ESPECIAIS",
+        "MÚSCULOS DA MASTIGAÇÃO"
+      ],
+      "funcoes": [
+        "Elevação da mandíbula",
+        "Protrusão leve da mandíbula (principalmente pelas fibras superficiais)"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Mastigar alimento mais consistente ou chiclete (com moderação).",
+      "exercicio_passivo": "Abertura suave da boca com leve pressão inferior sobre o queixo."
+    },
+    {
+      "nome": "Temporal",
+      "localizacao": [
+        "MÚSCULOS ACESSÓRIOS E ESPECIAIS",
+        "MÚSCULOS DA MASTIGAÇÃO"
+      ],
+      "funcoes": [
+        "Elevação da mandíbula",
+        "Retração da mandíbula (predominantemente pelas fibras posteriores)"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Cerar os dentes com força (contração isométrica controlada).",
+      "exercicio_passivo": "Depressão mandibular (abrir a boca) com alongamento suave."
+    },
+    {
+      "nome": "Pterigóideo Medial",
+      "localizacao": [
+        "MÚSCULOS ACESSÓRIOS E ESPECIAIS",
+        "MÚSCULOS DA MASTIGAÇÃO"
+      ],
+      "funcoes": [
+        "Elevação da mandíbula",
+        "Protrusão leve da mandíbula",
+        "Movimento de lateralidade da mandíbula em conjunto com o pterigóideo lateral do lado oposto"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Morder projetando levemente o queixo para frente.",
+      "exercicio_passivo": "Retração suave da mandíbula com abertura controlada."
+    },
+    {
+      "nome": "Pterigóideo Lateral",
+      "localizacao": [
+        "MÚSCULOS ACESSÓRIOS E ESPECIAIS",
+        "MÚSCULOS DA MASTIGAÇÃO"
+      ],
+      "funcoes": [
+        "Protrusão da mandíbula",
+        "Desvio lateral da mandíbula",
+        "Participa da abertura da boca (depressão mandibular) quando ambas as porções atuam bilateralmente"
+      ],
+      "obs": "É o único músculo da mastigação que contribui para a abertura da boca.",
+      "exercicio_ativo": "Desvio lateral da mandíbula e projeção anterior do queixo.",
+      "exercicio_passivo": "Retração da mandíbula com leve elevação."
+    },
+    {
+      "nome": "Esternocleidomastóideo",
+      "localizacao": ["MÚSCULOS ACESSÓRIOS E ESPECIAIS", "MÚSCULOS DO PESCOÇO"],
+      "funcoes": [
+        "Flexão do pescoço (bilateral)",
+        "Rotação contralateral da cabeça (unilateral)",
+        "Flexão lateral ipsilateral do pescoço",
+        "Auxílio na elevação do esterno durante inspiração forçada"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Flexão cervical contra resistência e inclinação com resistência manual.",
+      "exercicio_passivo": "Extensão cervical com leve rotação contrária."
+    },
+    {
+      "nome": "Escalenos",
+      "localizacao": ["MÚSCULOS ACESSÓRIOS E ESPECIAIS", "MÚSCULOS DO PESCOÇO"],
+      "funcoes": [
+        "Flexão do pescoço",
+        "Flexão lateral do pescoço",
+        "Elevação da 1ª e 2ª costelas como músculos inspiratórios acessórios"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Inspiração forçada mantendo o pescoço estabilizado.",
+      "exercicio_passivo": "Alongamento inclinando a cabeça para o lado oposto."
+    },
+    {
+      "nome": "Platisma",
+      "localizacao": ["MÚSCULOS ACESSÓRIOS E ESPECIAIS", "MÚSCULOS DO PESCOÇO"],
+      "funcoes": [
+        "Tensionar a pele do pescoço",
+        "Auxiliar na depressão da mandíbula",
+        "Atuar em expressões faciais de medo ou tensão"
+      ],
+      "obs": "",
+      "exercicio_ativo": "Fazer careta forçando o pescoço e a mandíbula para baixo.",
+      "exercicio_passivo": "Massagem e técnicas de relaxamento na região cervical e mandibular."
+    }
+  ]
+}
